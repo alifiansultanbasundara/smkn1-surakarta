@@ -1,0 +1,34 @@
+@props([
+    'action',
+    'placeholder' => 'Cari data...',
+    'queryName' => 'q',
+    'resetUrl' => null,
+])
+
+<form method="GET" action="{{ $action }}" class="row g-2 align-items-end mb-3">
+    <div class="col-12 col-md-4 col-lg-3">
+        <label for="search-{{ $queryName }}" class="form-label small text-muted mb-1">Pencarian</label>
+        <div class="input-group">
+            <span class="input-group-text bg-white"><i class="bi bi-search" aria-hidden="true"></i></span>
+            <input
+                type="search"
+                id="search-{{ $queryName }}"
+                name="{{ $queryName }}"
+                value="{{ request($queryName) }}"
+                class="form-control"
+                placeholder="{{ $placeholder }}"
+            >
+        </div>
+    </div>
+
+    {{ $slot }}
+
+    <div class="col-auto d-flex gap-2">
+        <button type="submit" class="btn btn-primary">
+            <i class="bi bi-funnel me-1" aria-hidden="true"></i> Terapkan
+        </button>
+        @if($resetUrl)
+            <a href="{{ $resetUrl }}" class="btn btn-outline-secondary">Reset</a>
+        @endif
+    </div>
+</form>

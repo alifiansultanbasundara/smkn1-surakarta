@@ -1,6 +1,9 @@
 <?php
 
 return [
+    // Password demo untuk seeder (dibaca dari .env, tidak ditulis keras di kode)
+    'seed_default_password' => env('SEED_DEFAULT_PASSWORD'),
+
     // Bobot default perhitungan nilai akhir (total harus 100)
     'bobot_nilai' => [
         'tugas' => 20,

@@ -33,3 +33,4 @@ Mengikuti protokol pada `02_SKILLS_PROTOCOL.md`, daftar skill di bawah ini dipil
 | Fase | Skill yang diterapkan | Hasil gerbang |
 | --- | --- | --- |
 | Fase 0 | `laravel-patterns`, `coding-standards`, `git-workflow` | Lulus: `php artisan about`, `php artisan migrate` (MySQL 8.0.30), `pnpm run build` (372ms) sukses. |
+| Fase 1 | `laravel-patterns`, `laravel-security`, `database-migrations`, `mysql-patterns`, `security-review` | Lulus: `migrate:fresh --seed` sukses, 9 test (`AuthTest`, `RbacTest`, `ExampleTest`) hijau, Pint bersih. |

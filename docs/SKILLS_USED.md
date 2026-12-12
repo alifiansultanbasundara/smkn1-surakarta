@@ -36,3 +36,4 @@ Mengikuti protokol pada `02_SKILLS_PROTOCOL.md`, daftar skill di bawah ini dipil
 | Fase 1 | `laravel-patterns`, `laravel-security`, `database-migrations`, `mysql-patterns`, `security-review` | Lulus: `migrate:fresh --seed` sukses, 9 test (`AuthTest`, `RbacTest`, `ExampleTest`) hijau, Pint bersih. |
 | Fase 2 | `laravel-patterns`, `laravel-security`, `laravel-tdd`, `coding-standards` | Lulus: 7 halaman publik HTTP 200, CRUDS konten publik Admin & `PublikDinamisTest` hijau. |
 | Fase 3 | `laravel-patterns`, `mysql-patterns`, `laravel-tdd`, `coding-standards` | Lulus: Master akademik Admin, deteksi bentrok jadwal (`KonflikJadwalTest`), proteksi hapus relasi (`HapusTerlindungiTest`) hijau. |
+| Fase 4 | `laravel-patterns`, `laravel-security`, `laravel-tdd`, `coding-standards` | Lulus: Dashboard Guru (nilai, materi, tugas, presensi), `BerkasController` privat, `NilaiServiceTest`, `NilaiFlowTest`, `PresensiFlowTest` hijau. |

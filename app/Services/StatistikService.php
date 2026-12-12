@@ -2,18 +2,17 @@
 
 namespace App\Services;
 
-use App\Enums\StatusLowongan;
 use App\Enums\StatusPendaftaranEkskul;
 use App\Enums\StatusSiswa;
 use App\Enums\TipePegawai;
 use App\Models\Jurusan;
 use App\Models\Kelas;
+use App\Models\LowonganBkk;
 use App\Models\MitraIndustri;
 use App\Models\Pegawai;
 use App\Models\PendaftaranEkskul;
 use App\Models\RiwayatKelasSiswa;
 use App\Models\Siswa;
-use App\Models\LowonganBkk;
 
 class StatistikService
 {

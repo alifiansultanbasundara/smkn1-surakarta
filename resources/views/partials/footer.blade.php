@@ -1,3 +1,15 @@
+@php
+    $alamatPublik = ($pengaturanGlobal['alamat'] ?? null) && ! str_contains((string) $pengaturanGlobal['alamat'], '[VERIFIKASI]')
+        ? $pengaturanGlobal['alamat']
+        : 'Surakarta, Jawa Tengah';
+    $teleponPublik = ($pengaturanGlobal['telepon'] ?? null) && ! str_contains((string) $pengaturanGlobal['telepon'], '[VERIFIKASI]')
+        ? $pengaturanGlobal['telepon']
+        : 'Belum dipublikasikan';
+    $emailPublik = ($pengaturanGlobal['email'] ?? null) && ! str_contains((string) $pengaturanGlobal['email'], '[VERIFIKASI]')
+        ? $pengaturanGlobal['email']
+        : 'Belum dipublikasikan';
+@endphp
+
 <footer class="bg-brand text-white pt-5 pb-4 mt-5">
     <div class="container">
         <div class="row g-4">
@@ -36,9 +48,9 @@
             <div class="col-sm-6 col-lg-4">
                 <h2 class="h6 fw-bold text-accent mb-3">Kontak Sekolah</h2>
                 <ul class="list-unstyled small text-white-50 d-grid gap-2 mb-0">
-                    <li><i class="bi bi-geo-alt me-2 text-accent" aria-hidden="true"></i>{{ $pengaturanGlobal['alamat'] ?? '[VERIFIKASI]' }}</li>
-                    <li><i class="bi bi-telephone me-2 text-accent" aria-hidden="true"></i>{{ $pengaturanGlobal['telepon'] ?? '[VERIFIKASI]' }}</li>
-                    <li><i class="bi bi-envelope me-2 text-accent" aria-hidden="true"></i>{{ $pengaturanGlobal['email'] ?? '[VERIFIKASI]' }}</li>
+                    <li><i class="bi bi-geo-alt me-2 text-accent" aria-hidden="true"></i>{{ $alamatPublik }}</li>
+                    <li><i class="bi bi-telephone me-2 text-accent" aria-hidden="true"></i>{{ $teleponPublik }}</li>
+                    <li><i class="bi bi-envelope me-2 text-accent" aria-hidden="true"></i>{{ $emailPublik }}</li>
                 </ul>
             </div>
         </div>

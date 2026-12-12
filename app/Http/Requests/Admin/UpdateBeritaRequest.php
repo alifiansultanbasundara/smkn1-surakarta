@@ -2,6 +2,4 @@
 
 namespace App\Http\Requests\Admin;
 
-class UpdateBeritaRequest extends StoreBeritaRequest
-{
-}
+class UpdateBeritaRequest extends StoreBeritaRequest {}

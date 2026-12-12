@@ -66,6 +66,7 @@ class TugasController extends Controller
         $tugasList = $tugasQuery->orderBy('batas_waktu')->paginate((int) config('sekolah.pagination.admin', 15))->withQueryString();
 
         $pengumpulanMap = PengumpulanTugas::query()
+            ->with('tugas')
             ->where('siswa_id', $siswa->id)
             ->whereIn('tugas_id', $tugasList->pluck('id'))
             ->get()

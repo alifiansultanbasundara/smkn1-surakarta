@@ -104,7 +104,7 @@ class TugasController extends Controller
             ->sortBy('nama_lengkap')
             ->values();
 
-        $pengumpulanMap = $tugas->pengumpulan()->get()->keyBy('siswa_id');
+        $pengumpulanMap = $tugas->pengumpulan()->with('tugas')->get()->keyBy('siswa_id');
 
         if ($statusFilter) {
             $siswaList = $siswaList->filter(function ($siswa) use ($pengumpulanMap, $statusFilter): bool {

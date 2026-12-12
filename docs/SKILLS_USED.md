@@ -38,3 +38,4 @@ Mengikuti protokol pada `02_SKILLS_PROTOCOL.md`, daftar skill di bawah ini dipil
 | Fase 3 | `laravel-patterns`, `mysql-patterns`, `laravel-tdd`, `coding-standards` | Lulus: Master akademik Admin, deteksi bentrok jadwal (`KonflikJadwalTest`), proteksi hapus relasi (`HapusTerlindungiTest`) hijau. |
 | Fase 4 | `laravel-patterns`, `laravel-security`, `laravel-tdd`, `coding-standards` | Lulus: Dashboard Guru (nilai, materi, tugas, presensi), `BerkasController` privat, `NilaiServiceTest`, `NilaiFlowTest`, `PresensiFlowTest` hijau. |
 | Fase 5 | `laravel-patterns`, `laravel-security`, `mysql-patterns`, `laravel-tdd` | Lulus: Dashboard Siswa (biodata, transkrip, materi, tugas, presensi, ekskul), `TugasFlowTest`, `EkskulFlowTest` hijau. |
+| Fase 6 | `laravel-verification`, `verification-loop`, `security-review`, `laravel-tdd` | Lulus: Perintah Artisan, audit keamanan, seluruh suite test, Pint, dan build produksi Vite. |

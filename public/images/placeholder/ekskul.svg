@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Ekstrakurikuler">
+  <defs>
+    <linearGradient id="gEkskul" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#12294d"/>
+      <stop offset="100%" stop-color="#27508c"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#gEkskul)"/>
+  <circle cx="400" cy="210" r="64" fill="#e9a820" opacity="0.25"/>
+  <text x="400" y="220" text-anchor="middle" fill="#e9a820" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="800">★</text>
+  <text x="400" y="325" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700">Ekstrakurikuler</text>
+</svg>

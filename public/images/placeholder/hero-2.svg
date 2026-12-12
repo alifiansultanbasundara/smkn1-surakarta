@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 720" width="1600" height="720" role="img" aria-label="Pembelajaran Vokasi Modern">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1b3a6b"/>
+      <stop offset="100%" stop-color="#0f2547"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="720" fill="url(#bg2)"/>
+  <circle cx="280" cy="180" r="210" fill="#e9a820" opacity="0.14"/>
+  <rect x="980" y="120" width="460" height="480" rx="32" fill="#ffffff" fill-opacity="0.06"/>
+  <text x="800" y="340" text-anchor="middle" fill="#e9a820" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="3">KOMPETENSI KEAHLIAN</text>
+  <text x="800" y="405" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="46" font-weight="800">Pendidikan Vokasi Berbasis Industri</text>
+</svg>

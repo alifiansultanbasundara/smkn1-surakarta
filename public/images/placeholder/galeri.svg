@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Galeri Kegiatan">
+  <defs>
+    <linearGradient id="gGaleri" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#12294d"/>
+      <stop offset="100%" stop-color="#1b3a6b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#gGaleri)"/>
+  <circle cx="400" cy="260" r="76" fill="#e9a820" opacity="0.22"/>
+  <polygon points="340,305 385,250 420,285 450,255 480,305" fill="#e9a820"/>
+  <text x="400" y="395" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700">Galeri Sekolah</text>
+  <text x="400" y="430" text-anchor="middle" fill="#cbd5e1" font-family="Inter, Arial, sans-serif" font-size="18">SMK N 1 Surakarta (Foto Contoh)</text>
+</svg>

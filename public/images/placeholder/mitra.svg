@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240" role="img" aria-label="Mitra Industri">
+  <rect width="400" height="240" rx="16" fill="#f4f6fa"/>
+  <rect x="16" y="16" width="368" height="208" rx="12" fill="none" stroke="#1b3a6b" stroke-opacity="0.2" stroke-width="2"/>
+  <text x="200" y="114" text-anchor="middle" fill="#1b3a6b" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="800">MITRA DUDI</text>
+  <text x="200" y="144" text-anchor="middle" fill="#6b7280" font-family="Inter, Arial, sans-serif" font-size="14">Mitra Industri Contoh</text>
+</svg>

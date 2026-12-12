@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Logo SMK N 1 Surakarta">
+  <defs>
+    <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1b3a6b"/>
+      <stop offset="100%" stop-color="#12294d"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="22" fill="url(#logoGrad)"/>
+  <circle cx="60" cy="60" r="46" fill="none" stroke="#e9a820" stroke-width="4"/>
+  <text x="60" y="56" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="800">SMKN 1</text>
+  <text x="60" y="78" text-anchor="middle" fill="#e9a820" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">SURAKARTA</text>
+</svg>

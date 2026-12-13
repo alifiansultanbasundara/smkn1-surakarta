@@ -21,7 +21,7 @@
                 <div class="row g-4">
                     @foreach($beritaList as $berita)
                         <div class="col-md-6 col-lg-4">
-                            <article class="card card-elevated h-100 overflow-hidden">
+                            <article class="card card-elevated card-hover-accent h-100 overflow-hidden">
                                 <img
                                     src="{{ $berita->cover ? asset('storage/'.$berita->cover) : asset('images/placeholder/berita.svg') }}"
                                     class="card-img-top"
@@ -31,8 +31,9 @@
                                 >
                                 <div class="card-body d-flex flex-column">
                                     <div class="small text-muted mb-2">
-                                        <i class="bi bi-calendar3 me-1" aria-hidden="true"></i>
-                                        {{ \App\Support\Helpers::tanggalIndonesia($berita->terbit_pada) }}
+                                        <span class="badge rounded-pill badge-soft-primary px-2 py-1">
+                                            <i class="bi bi-calendar3 me-1" aria-hidden="true"></i>{{ \App\Support\Helpers::tanggalIndonesia($berita->terbit_pada) }}
+                                        </span>
                                     </div>
                                     <h2 class="h5 fw-bold mb-2">{{ $berita->judul }}</h2>
                                     <p class="small text-muted flex-grow-1">{{ $berita->ringkasan }}</p>

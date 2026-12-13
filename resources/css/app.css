@@ -158,16 +158,32 @@ body {
 }
 
 .card-elevated {
-    border: 1px solid rgba(15, 23, 42, 0.06);
+    border: 1px solid rgba(15, 23, 42, 0.08);
     border-radius: var(--radius);
     box-shadow: var(--shadow-sm);
     background-color: var(--surface);
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
 }
 
-.card-elevated:hover {
-    transform: translateY(-3px);
-    box-shadow: var(--shadow-md);
+.card-elevated.card-hover-accent:hover,
+.stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(18, 41, 77, 0.12);
+    border-color: rgba(233, 168, 32, 0.78);
+}
+
+.card-hover-accent .card-img-top,
+.card-hover-accent img.card-zoom-img {
+    transition: transform 0.3s ease;
+}
+
+.card-hover-accent:hover .card-img-top,
+.card-hover-accent:hover img.card-zoom-img {
+    transform: scale(1.03);
+}
+
+.stat-card {
+    position: relative;
 }
 
 .stat-card-icon {
@@ -180,6 +196,122 @@ body {
     background-color: rgba(27, 58, 107, 0.1);
     color: var(--brand-primary);
     font-size: 1.4rem;
+    transition: background-color 0.22s ease, color 0.22s ease;
+}
+
+.stat-card:hover .stat-card-icon {
+    background-color: var(--brand-primary);
+    color: var(--brand-accent);
+}
+
+/* Tabler-style Soft Badges */
+.badge-soft-success {
+    background-color: rgba(25, 135, 84, 0.13) !important;
+    color: #146c43 !important;
+    border: 1px solid rgba(25, 135, 84, 0.28);
+    font-weight: 600;
+}
+
+.badge-soft-warning {
+    background-color: rgba(233, 168, 32, 0.18) !important;
+    color: #855200 !important;
+    border: 1px solid rgba(233, 168, 32, 0.38);
+    font-weight: 600;
+}
+
+.badge-soft-danger {
+    background-color: rgba(220, 53, 69, 0.12) !important;
+    color: #b02a37 !important;
+    border: 1px solid rgba(220, 53, 69, 0.28);
+    font-weight: 600;
+}
+
+.badge-soft-secondary {
+    background-color: rgba(100, 116, 139, 0.13) !important;
+    color: #475569 !important;
+    border: 1px solid rgba(100, 116, 139, 0.26);
+    font-weight: 600;
+}
+
+.badge-soft-primary {
+    background-color: rgba(27, 58, 107, 0.11) !important;
+    color: var(--brand-primary) !important;
+    border: 1px solid rgba(27, 58, 107, 0.22);
+    font-weight: 600;
+}
+
+.badge-soft-info {
+    background-color: rgba(13, 110, 253, 0.1) !important;
+    color: #084298 !important;
+    border: 1px solid rgba(13, 110, 253, 0.24);
+    font-weight: 600;
+}
+
+.status-dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    vertical-align: middle;
+}
+
+/* Tabler-style Table & Filter Toolbar */
+.table-tabler-wrap {
+    border: 1px solid #e2e8f0;
+    border-radius: 0.65rem;
+    overflow-x: auto;
+    background-color: #ffffff;
+}
+
+.table-tabler > thead th {
+    font-size: 0.74rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #475569;
+    font-weight: 700;
+    background-color: #f8fafc;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 0.75rem 0.85rem;
+    white-space: nowrap;
+}
+
+.table-tabler > tbody td {
+    padding: 0.85rem;
+    border-bottom-color: #f1f5f9;
+}
+
+.table-tabler > tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.table-tabler > tbody tr:hover {
+    background-color: rgba(27, 58, 107, 0.025);
+}
+
+.search-toolbar {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 0.65rem;
+    padding: 0.9rem 1rem;
+    margin-bottom: 1.15rem;
+}
+
+/* BKK Mitra grid cards */
+.mitra-logo-box {
+    height: 84px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f8fafc;
+    border: 1px solid rgba(15, 23, 42, 0.06);
+    border-radius: 0.65rem;
+    padding: 0.65rem;
+}
+
+.mitra-logo-box img {
+    max-height: 64px;
+    max-width: 100%;
+    object-fit: contain;
 }
 
 /* Sidebar dashboard */

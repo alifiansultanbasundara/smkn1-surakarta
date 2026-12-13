@@ -46,27 +46,31 @@
     @endif
 
     <x-card title="Riwayat Kehadiran">
-        <form method="GET" action="{{ route('siswa.presensi.index') }}" class="row g-2 align-items-end mb-3">
-            <div class="col-md-4">
-                <label for="mata_pelajaran_id" class="form-label small text-muted mb-1">Mata Pelajaran</label>
-                <select id="mata_pelajaran_id" name="mata_pelajaran_id" class="form-select">
-                    <option value="">Semua Mapel</option>
-                    @foreach($mapelList as $id => $nama)
-                        <option value="{{ $id }}" @selected((string) $mapelId === (string) $id)>{{ $nama }}</option>
-                    @endforeach
-                </select>
-            </div>
-            <div class="col-6 col-md-3">
-                <label for="dari" class="form-label small text-muted mb-1">Dari Tanggal</label>
-                <input type="date" id="dari" name="dari" value="{{ $dari }}" class="form-control">
-            </div>
-            <div class="col-6 col-md-3">
-                <label for="sampai" class="form-label small text-muted mb-1">Sampai Tanggal</label>
-                <input type="date" id="sampai" name="sampai" value="{{ $sampai }}" class="form-control">
-            </div>
-            <div class="col-auto d-flex gap-2">
-                <button type="submit" class="btn btn-primary">Filter</button>
-                <a href="{{ route('siswa.presensi.index') }}" class="btn btn-outline-secondary">Reset</a>
+        <form method="GET" action="{{ route('siswa.presensi.index') }}" class="search-toolbar">
+            <div class="row g-2 align-items-end">
+                <div class="col-12 col-md-4 col-lg">
+                    <label for="mata_pelajaran_id" class="form-label small text-muted fw-medium mb-1">Mata Pelajaran</label>
+                    <select id="mata_pelajaran_id" name="mata_pelajaran_id" class="form-select">
+                        <option value="">Semua Mapel</option>
+                        @foreach($mapelList as $id => $nama)
+                            <option value="{{ $id }}" @selected((string) $mapelId === (string) $id)>{{ $nama }}</option>
+                        @endforeach
+                    </select>
+                </div>
+                <div class="col-6 col-md-3 col-lg-auto">
+                    <label for="dari" class="form-label small text-muted fw-medium mb-1">Dari Tanggal</label>
+                    <input type="date" id="dari" name="dari" value="{{ $dari }}" class="form-control">
+                </div>
+                <div class="col-6 col-md-3 col-lg-auto">
+                    <label for="sampai" class="form-label small text-muted fw-medium mb-1">Sampai Tanggal</label>
+                    <input type="date" id="sampai" name="sampai" value="{{ $sampai }}" class="form-control">
+                </div>
+                <div class="col-12 col-sm-auto d-flex gap-2 ms-lg-auto">
+                    <button type="submit" class="btn btn-primary flex-fill flex-sm-grow-0 text-nowrap">
+                        <i class="bi bi-funnel me-1" aria-hidden="true"></i> Filter
+                    </button>
+                    <a href="{{ route('siswa.presensi.index') }}" class="btn btn-outline-secondary flex-fill flex-sm-grow-0 text-nowrap">Reset</a>
+                </div>
             </div>
         </form>
 

@@ -7,8 +7,8 @@
 
     <x-card>
         <x-search-bar :action="route('admin.pendaftaran-ekskul.index')" placeholder="Cari nama siswa..." :reset-url="route('admin.pendaftaran-ekskul.index')">
-            <div class="col-6 col-md-3">
-                <label for="status" class="form-label small text-muted mb-1">Status</label>
+            <div class="col-6 col-md-3 col-lg-2">
+                <label for="status" class="form-label small text-muted fw-medium mb-1">Status</label>
                 <select id="status" name="status" class="form-select">
                     <option value="">Semua Status</option>
                     @foreach(\App\Enums\StatusPendaftaranEkskul::cases() as $case)
@@ -16,8 +16,8 @@
                     @endforeach
                 </select>
             </div>
-            <div class="col-6 col-md-3">
-                <label for="ekstrakurikuler_id" class="form-label small text-muted mb-1">Ekstrakurikuler</label>
+            <div class="col-6 col-md-3 col-lg-3">
+                <label for="ekstrakurikuler_id" class="form-label small text-muted fw-medium mb-1">Ekstrakurikuler</label>
                 <select id="ekstrakurikuler_id" name="ekstrakurikuler_id" class="form-select">
                     <option value="">Semua Ekskul</option>
                     @foreach($ekskulList as $id => $nama)

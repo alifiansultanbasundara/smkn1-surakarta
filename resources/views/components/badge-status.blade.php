@@ -14,8 +14,20 @@
         $resolvedLabel ??= (string) $status;
         $resolvedBadge ??= 'bg-secondary';
     }
+    $softMap = [
+        'bg-success' => 'badge-soft-success',
+        'bg-warning text-dark' => 'badge-soft-warning',
+        'bg-warning' => 'badge-soft-warning',
+        'bg-danger' => 'badge-soft-danger',
+        'bg-secondary' => 'badge-soft-secondary',
+        'bg-primary' => 'badge-soft-primary',
+        'bg-info text-dark' => 'badge-soft-info',
+        'bg-info' => 'badge-soft-info',
+    ];
+
+    $finalBadge = $softMap[$resolvedBadge] ?? $resolvedBadge;
 @endphp
 
-<span {{ $attributes->merge(['class' => 'badge '.$resolvedBadge]) }}>
+<span {{ $attributes->merge(['class' => 'badge rounded-pill px-2 py-1 '.$finalBadge]) }}>
     {{ $resolvedLabel }}
 </span>

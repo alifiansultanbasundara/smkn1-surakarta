@@ -132,7 +132,7 @@
                 <div class="row g-4">
                     @foreach($beritaTerbaru as $berita)
                         <div class="col-md-4">
-                            <article class="card card-elevated h-100 overflow-hidden">
+                            <article class="card card-elevated card-hover-accent h-100 overflow-hidden">
                                 <img
                                     src="{{ $berita->cover ? asset('storage/'.$berita->cover) : asset('images/placeholder/berita.svg') }}"
                                     class="card-img-top"
@@ -179,7 +179,7 @@
                             @if($item->tipe === \App\Enums\TipeGaleri::Foto)
                                 <a
                                     href="{{ $item->file_path ? asset('storage/'.$item->file_path) : asset('images/placeholder/galeri.svg') }}"
-                                    class="glightbox d-block card card-elevated overflow-hidden text-decoration-none"
+                                    class="glightbox d-block card card-elevated card-hover-accent overflow-hidden text-decoration-none"
                                     data-gallery="beranda-galeri"
                                     data-title="{{ $item->judul }}"
                                     data-description="{{ $item->deskripsi }}"
@@ -198,7 +198,7 @@
                             @else
                                 <a
                                     href="https://www.youtube-nocookie.com/embed/{{ $item->youtube_id }}"
-                                    class="glightbox d-block card card-elevated overflow-hidden text-decoration-none position-relative"
+                                    class="glightbox d-block card card-elevated card-hover-accent overflow-hidden text-decoration-none position-relative"
                                     data-gallery="beranda-galeri"
                                     data-title="{{ $item->judul }}"
                                 >
@@ -235,9 +235,9 @@
                 <div class="row g-3">
                     @foreach($jurusanList as $jurusan)
                         <div class="col-md-6 col-lg-3">
-                            <div class="card card-elevated h-100">
+                            <div class="card card-elevated card-hover-accent h-100">
                                 <div class="card-body d-flex flex-column">
-                                    <span class="badge bg-primary-subtle text-brand align-self-start mb-2">{{ $jurusan->singkatan }}</span>
+                                    <span class="badge rounded-pill badge-soft-primary align-self-start mb-2">{{ $jurusan->singkatan }}</span>
                                     <h3 class="h6 fw-bold mb-2">{{ $jurusan->nama }}</h3>
                                     <p class="small text-muted flex-grow-1 mb-3">{{ \Illuminate\Support\Str::limit($jurusan->deskripsi, 100) }}</p>
                                     <a href="{{ route('public.jurusan') }}" class="small fw-semibold text-decoration-none">Lihat detail &rarr;</a>
@@ -266,15 +266,25 @@
             @else
                 <div class="row g-3">
                     @foreach($lowonganTerbaru as $lowongan)
+                        @php($statusEfektif = $lowongan->statusEfektif())
                         <div class="col-md-4">
-                            <div class="card card-elevated h-100">
+                            <div class="card card-elevated card-hover-accent h-100">
                                 <div class="card-body d-flex flex-column">
-                                    <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                                    <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
                                         <x-badge-status :status="$lowongan->tipe" />
-                                        <x-badge-status :status="$lowongan->statusEfektif()" />
+                                        <span class="badge rounded-pill px-2 py-1 d-inline-flex align-items-center gap-1 {{ $statusEfektif === \App\Enums\StatusLowongan::Buka ? 'badge-soft-success' : 'badge-soft-secondary' }}">
+                                            <span class="status-dot {{ $statusEfektif === \App\Enums\StatusLowongan::Buka ? 'bg-success' : 'bg-secondary' }}" aria-hidden="true"></span>
+                                            {{ $statusEfektif->label() }}
+                                        </span>
                                     </div>
                                     <h3 class="h6 fw-bold mb-1">{{ $lowongan->judul }}</h3>
-                                    <div class="small text-muted mb-2">{{ $lowongan->mitraIndustri?->nama ?? 'Mitra Industri' }}</div>
+                                    <div class="small text-brand fw-medium mb-2">{{ $lowongan->mitraIndustri?->nama ?? 'Mitra Industri' }}</div>
+                                    <div class="d-flex flex-wrap gap-1 mb-2">
+                                        <span class="badge badge-soft-primary">{{ $lowongan->jurusan?->singkatan ?? 'Semua Jurusan' }}</span>
+                                        @if($lowongan->lokasi)
+                                            <span class="badge bg-light text-secondary border"><i class="bi bi-geo-alt me-1" aria-hidden="true"></i>{{ $lowongan->lokasi }}</span>
+                                        @endif
+                                    </div>
                                     <p class="small text-muted flex-grow-1 mb-3">{{ \Illuminate\Support\Str::limit($lowongan->deskripsi, 95) }}</p>
                                     <a href="{{ route('public.bkk') }}" class="btn btn-sm btn-outline-primary align-self-start">Lihat Info BKK</a>
                                 </div>

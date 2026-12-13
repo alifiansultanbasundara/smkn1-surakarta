@@ -72,7 +72,7 @@
                                     <span class="fw-medium">{{ $siswa->riwayatKelasAktif->kelas->nama }}</span>
                                     <div class="text-muted">{{ $siswa->riwayatKelasAktif->kelas->jurusan?->singkatan }}</div>
                                 @else
-                                    <span class="badge bg-warning text-dark">Belum ada kelas</span>
+                                    <span class="badge rounded-pill badge-soft-warning">Belum ada kelas</span>
                                 @endif
                             </td>
                             <td class="small">{{ $siswa->tahun_masuk }}</td>

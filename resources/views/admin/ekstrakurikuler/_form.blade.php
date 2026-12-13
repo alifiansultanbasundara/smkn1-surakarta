@@ -18,7 +18,7 @@
             :current-image="$ekstrakurikuler?->gambar ? asset('storage/'.$ekstrakurikuler->gambar) : null"
             help="JPG, PNG, WEBP maksimal 2 MB."
         />
-        <x-form.checkbox name="is_active" label="Aktif dan tampil di publik &amp; pendaftaran siswa" :checked="$ekstrakurikuler ? $ekstrakurikuler->is_active : true" />
+        <x-form.checkbox name="is_active" label="Aktif dan tampil di publik & pendaftaran siswa" :checked="$ekstrakurikuler ? $ekstrakurikuler->is_active : true" />
     </div>
 </div>
 

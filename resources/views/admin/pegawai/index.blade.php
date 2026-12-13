@@ -3,7 +3,7 @@
 @section('title', 'Guru & Karyawan')
 
 @section('content')
-    <x-page-header title="Guru &amp; Karyawan" subtitle="Kelola data pendidik dan tenaga kependidikan. Akun login dibuat otomatis untuk tipe Guru.">
+    <x-page-header title="Guru & Karyawan" subtitle="Kelola data pendidik dan tenaga kependidikan. Akun login dibuat otomatis untuk tipe Guru.">
         <a href="{{ route('admin.pegawai.create') }}" class="btn btn-primary">
             <i class="bi bi-plus-lg me-1" aria-hidden="true"></i> Tambah Pegawai
         </a>

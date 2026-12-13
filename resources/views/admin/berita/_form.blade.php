@@ -11,7 +11,7 @@
     </div>
     <div class="col-md-4">
         <x-form.select name="status" label="Status Publikasi" :options="$statusOpts" :selected="$berita?->status?->value ?? 'draft'" :placeholder="null" required />
-        <x-form.input name="terbit_pada" label="Tanggal &amp; Jam Terbit" type="datetime-local" :value="$berita?->terbit_pada?->format('Y-m-d\TH:i')" help="Kosongkan untuk otomatis memakai waktu saat terbit." />
+        <x-form.input name="terbit_pada" label="Tanggal & Jam Terbit" type="datetime-local" :value="$berita?->terbit_pada?->format('Y-m-d\TH:i')" help="Kosongkan untuk otomatis memakai waktu saat terbit." />
         <x-form.file
             name="cover"
             label="Gambar Cover (Opsional)"

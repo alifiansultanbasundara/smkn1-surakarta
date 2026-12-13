@@ -7,6 +7,6 @@
   </defs>
   <rect width="1600" height="720" fill="url(#bg3)"/>
   <circle cx="800" cy="360" r="320" fill="#e9a820" opacity="0.09"/>
-  <text x="800" y="340" text-anchor="middle" fill="#e9a820" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="3">BKK &amp; MITRA DUDI</text>
-  <text x="800" y="405" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="46" font-weight="800">Menjembatani Lulusan Menuju Dunia Kerja</text>
+  <text x="800" y="36%" text-anchor="middle" fill="#e9a820" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="3">BKK &amp; MITRA DUDI</text>
+  <text x="800" y="46%" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="46" font-weight="800">Menjembatani Lulusan Menuju Dunia Kerja</text>
 </svg>

@@ -6,7 +6,7 @@
     <div class="card border-0 shadow-lg rounded-4 overflow-hidden">
         <div class="card-body p-4 p-sm-5 bg-white">
             <div class="text-center mb-4">
-                <img src="{{ asset('images/logo.svg') }}" alt="Logo SMK N 1 Surakarta" width="56" height="56" class="mb-2">
+                <img src="{{ asset('images/logo-smkn1.png') }}" alt="Logo SMK N 1 Surakarta" height="72" class="mb-2" style="width: auto; height: 72px; object-fit: contain;">
                 <h1 class="h4 fw-bold text-brand mb-1">Portal SMK N 1 Surakarta</h1>
                 <p class="text-muted small mb-0">Masuk dengan akun Admin, NIP Guru, atau NIS Siswa.</p>
             </div>

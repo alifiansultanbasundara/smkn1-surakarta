@@ -57,7 +57,7 @@
             </x-card>
         </div>
         <div class="col-lg-5">
-            <x-card title="Komposisi Siswa Laki-laki &amp; Perempuan">
+            <x-card title="Komposisi Siswa Laki-laki & Perempuan">
                 <div style="height: 280px;">
                     <canvas data-chart='@json($chartGender)' aria-label="Grafik komposisi gender siswa"></canvas>
                 </div>

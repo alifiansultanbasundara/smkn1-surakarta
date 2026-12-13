@@ -3,7 +3,7 @@
 @section('title', 'Detail Sesi Presensi')
 
 @section('content')
-    <x-page-header :title="'Presensi Pertemuan ke-'.$sesi->pertemuan_ke" :subtitle="$penugasan->mataPelajaran->nama.' &middot; '.$penugasan->kelas->nama.' &middot; '.\App\Support\Helpers::tanggalIndonesia($sesi->tanggal)">
+    <x-page-header :title="'Presensi Pertemuan ke-'.$sesi->pertemuan_ke" :subtitle="$penugasan->mataPelajaran->nama.' · '.$penugasan->kelas->nama.' · '.\App\Support\Helpers::tanggalIndonesia($sesi->tanggal)">
         <a href="{{ route('guru.presensi.edit', [$penugasan, $sesi]) }}" class="btn btn-outline-primary">Edit Sesi</a>
         <a href="{{ route('guru.presensi.index', $penugasan) }}" class="btn btn-outline-secondary">Kembali</a>
     </x-page-header>

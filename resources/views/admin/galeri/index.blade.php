@@ -3,7 +3,7 @@
 @section('title', 'Kelola Galeri')
 
 @section('content')
-    <x-page-header title="Galeri Foto &amp; Video" subtitle="Kelola dokumentasi multimedia halaman publik.">
+    <x-page-header title="Galeri Foto & Video" subtitle="Kelola dokumentasi multimedia halaman publik.">
         <a href="{{ route('admin.galeri.create') }}" class="btn btn-primary">
             <i class="bi bi-plus-lg me-1" aria-hidden="true"></i> Tambah Item Galeri
         </a>

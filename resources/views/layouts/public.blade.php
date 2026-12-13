@@ -6,7 +6,7 @@
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <meta name="description" content="@yield('meta_description', 'Website resmi SMK N 1 Surakarta: informasi profil sekolah, kompetensi keahlian, ekstrakurikuler, berita kegiatan, galeri, dan BKK.')">
     <title>@yield('title', 'Beranda') - {{ config('app.name') }}</title>
-    <link rel="icon" type="image/svg+xml" href="{{ asset('images/logo.svg') }}">
+    <link rel="icon" type="image/png" href="{{ asset('images/logo-smkn1.png') }}">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
     @stack('styles')
 </head>

@@ -36,7 +36,7 @@
         </div>
 
         <div class="col-lg-7">
-            <x-card title="Riwayat Kelas &amp; Jurusan">
+            <x-card title="Riwayat Kelas & Jurusan">
                 @if($siswa->riwayatKelas->isEmpty())
                     <x-empty-state icon="bi-door-open" title="Belum ada riwayat kelas" description="Anda belum ditempatkan di kelas, hubungi Tata Usaha." />
                 @else

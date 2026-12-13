@@ -15,7 +15,7 @@
     <div class="row g-3 mb-4">
         <div class="col-6 col-lg-3">
             <x-stat-card
-                label="Kelas &amp; Jurusan"
+                label="Kelas & Jurusan"
                 :value="$kelasAktif?->nama ?? 'Belum ada'"
                 icon="bi-door-open"
                 :subtext="$kelasAktif?->jurusan?->singkatan ?? '-'"

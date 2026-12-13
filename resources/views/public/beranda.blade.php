@@ -6,6 +6,7 @@
 @section('content')
     {{-- 1. Hero Carousel --}}
     <section aria-label="Sorotan Utama">
+        <h1 class="visually-hidden">{{ $pengaturan['hero_judul'] ?? 'SMK Negeri 1 Surakarta' }}</h1>
         <div id="heroCarousel" class="carousel slide hero-carousel" data-bs-ride="carousel">
             <div class="carousel-indicators">
                 <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
@@ -23,15 +24,10 @@
                 @foreach($slides as $idx => $slide)
                     <div class="carousel-item {{ $idx === 0 ? 'active' : '' }}">
                         <img src="{{ asset($slide['img']) }}" class="d-block w-100" alt="{{ $slide['judul'] }}">
-                        <div class="carousel-caption d-flex flex-column justify-content-center h-100 pb-4">
-                            <div class="container">
+                        <div class="carousel-caption hero-overlay d-flex flex-column justify-content-end h-100 bottom-0 start-0 end-0 pb-5">
+                            <div class="container px-4 px-md-3">
                                 <div class="mx-auto" style="max-width: 720px;">
-                                    @if($idx === 0)
-                                        <h1 class="display-5 fw-bold text-white mb-2">{{ $slide['judul'] }}</h1>
-                                    @else
-                                        <h2 class="display-5 fw-bold text-white mb-2">{{ $slide['judul'] }}</h2>
-                                    @endif
-                                    <p class="lead text-white-75 mb-4">{{ $slide['sub'] }}</p>
+                                    <p class="hero-caption-desc lead text-white mb-3">{{ $slide['sub'] }}</p>
                                     <div class="d-flex justify-content-center gap-2 flex-wrap">
                                         <a href="{{ route('public.profil') }}" class="btn btn-accent px-4">Profil Sekolah</a>
                                         <a href="{{ route('public.bkk') }}" class="btn btn-outline-light px-4">Info BKK &amp; Mitra</a>

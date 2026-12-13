@@ -3,7 +3,7 @@
 @section('title', 'Detail Kelas '.$kelas->nama)
 
 @section('content')
-    <x-page-header :title="'Kelas: '.$kelas->nama" :subtitle="$kelas->jurusan?->nama.' &middot; '.$kelas->tahunAjaran?->labelLengkap()">
+    <x-page-header :title="'Kelas: '.$kelas->nama" :subtitle="$kelas->jurusan?->nama.' · '.$kelas->tahunAjaran?->labelLengkap()">
         <a href="{{ route('admin.kelas.edit', $kelas) }}" class="btn btn-outline-primary">Edit Kelas</a>
         <a href="{{ route('admin.kelas.index') }}" class="btn btn-outline-secondary">Kembali</a>
     </x-page-header>
@@ -61,7 +61,7 @@
                 @endif
             </x-card>
 
-            <x-card title="Mata Pelajaran &amp; Guru Pengampu">
+            <x-card title="Mata Pelajaran & Guru Pengampu">
                 @if($kelas->penugasanMengajar->isEmpty())
                     <p class="small text-muted mb-0">Belum ada penugasan mengajar untuk kelas ini.</p>
                 @else

@@ -119,9 +119,41 @@ body {
     object-fit: cover;
 }
 
+.hero-carousel .hero-overlay {
+    padding-top: 3rem;
+    background: linear-gradient(
+        to top,
+        rgba(10, 22, 43, 0.88) 0%,
+        rgba(10, 22, 43, 0.56) 28%,
+        rgba(10, 22, 43, 0.18) 46%,
+        rgba(10, 22, 43, 0) 60%
+    );
+    z-index: 1;
+    pointer-events: none;
+}
+
+.hero-carousel .hero-overlay a,
+.hero-carousel .hero-overlay button {
+    pointer-events: auto;
+}
+
+.hero-carousel .hero-caption-desc {
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+}
+
+.hero-carousel .carousel-indicators,
+.hero-carousel .carousel-control-prev,
+.hero-carousel .carousel-control-next {
+    z-index: 3;
+}
+
 @media (max-width: 767.98px) {
     .hero-carousel .carousel-item img {
-        height: 320px;
+        height: 360px;
+    }
+
+    .hero-carousel .hero-caption-desc {
+        font-size: 0.95rem;
     }
 }
 

@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <title>@yield('title', 'Dashboard') - {{ config('app.name') }}</title>
-    <link rel="icon" type="image/svg+xml" href="{{ asset('images/logo.svg') }}">
+    <link rel="icon" type="image/png" href="{{ asset('images/logo-smkn1.png') }}">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
     @stack('styles')
 </head>
@@ -25,7 +25,7 @@
         @if($sidebarPartial)
             <aside class="dashboard-sidebar d-none d-lg-flex flex-column p-3">
                 <a href="{{ route($user->role->dashboardRoute()) }}" class="d-flex align-items-center gap-2 text-white text-decoration-none mb-3 px-2 py-1">
-                    <img src="{{ asset('images/logo.svg') }}" alt="Logo SMK N 1 Surakarta" width="36" height="36">
+                    <img src="{{ asset('images/logo-smkn1.png') }}" alt="Logo SMK N 1 Surakarta" height="38" style="width: auto; height: 38px; object-fit: contain;">
                     <div>
                         <div class="fw-bold lh-sm">SMK N 1 Surakarta</div>
                         <div class="small text-white-50">Portal {{ $user->role->label() }}</div>
@@ -38,7 +38,10 @@
             {{-- Sidebar Offcanvas Mobile --}}
             <div class="offcanvas offcanvas-start dashboard-sidebar text-white" tabindex="-1" id="sidebarMobile" aria-labelledby="sidebarMobileLabel">
                 <div class="offcanvas-header border-bottom border-secondary border-opacity-25">
-                    <h2 class="offcanvas-title h6 fw-bold mb-0" id="sidebarMobileLabel">Portal {{ $user->role->label() }}</h2>
+                    <div class="d-flex align-items-center gap-2">
+                        <img src="{{ asset('images/logo-smkn1.png') }}" alt="Logo SMK N 1 Surakarta" height="32" style="width: auto; height: 32px; object-fit: contain;">
+                        <h2 class="offcanvas-title h6 fw-bold mb-0" id="sidebarMobileLabel">Portal {{ $user->role->label() }}</h2>
+                    </div>
                     <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Tutup menu"></button>
                 </div>
                 <div class="offcanvas-body d-flex flex-column p-3">

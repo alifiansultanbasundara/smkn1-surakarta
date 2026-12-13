@@ -5,7 +5,7 @@
 <nav class="navbar navbar-expand-lg navbar-dark sticky-top navbar-public {{ $isBeranda ? 'navbar-transparent' : '' }}" aria-label="Navigasi Utama">
     <div class="container">
         <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="{{ route('public.beranda') }}">
-            <img src="{{ asset('images/logo.svg') }}" alt="Logo SMK N 1 Surakarta" width="36" height="36">
+            <img src="{{ asset('images/logo-smkn1.png') }}" alt="Logo SMK N 1 Surakarta" height="38" style="width: auto; height: 38px; object-fit: contain;">
             <span>SMK N 1 Surakarta</span>
         </a>
 

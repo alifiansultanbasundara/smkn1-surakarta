@@ -3,7 +3,7 @@
 @section('title', 'Penugasan Mengajar')
 
 @section('content')
-    <x-page-header title="Penugasan Mengajar &amp; Jadwal" subtitle="Hubungkan guru, kelas, dan mata pelajaran, lalu atur jadwal mingguan.">
+    <x-page-header title="Penugasan Mengajar & Jadwal" subtitle="Hubungkan guru, kelas, dan mata pelajaran, lalu atur jadwal mingguan.">
         <a href="{{ route('admin.jadwal-mingguan') }}" class="btn btn-outline-primary">
             <i class="bi bi-table me-1" aria-hidden="true"></i> Lihat Jadwal Mingguan
         </a>

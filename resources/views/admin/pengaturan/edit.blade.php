@@ -3,7 +3,7 @@
 @section('title', 'Pengaturan Situs & Akademik')
 
 @section('content')
-    <x-page-header title="Pengaturan Situs &amp; Akademik" subtitle="Ubah identitas publik beranda, kontak, bobot nilai, dan batas ekskul." />
+    <x-page-header title="Pengaturan Situs & Akademik" subtitle="Ubah identitas publik beranda, kontak, bobot nilai, dan batas ekskul." />
 
     <x-card>
         <form method="POST" action="{{ route('admin.pengaturan.update') }}" data-disable-on-submit>

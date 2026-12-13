@@ -57,18 +57,18 @@ class KontenPublikSeeder extends Seeder
 
     private function seedProfilSekolah(): void
     {
-        // Sesuai kebijakan verifikasi: hanya baris pasti yang dipublikasikan langsung
+        // Hanya baris terverifikasi yang langsung dipublikasikan
         $baris = [
             ['label' => 'Nama Sekolah', 'nilai' => 'SMK N 1 Surakarta', 'urutan' => 1, 'is_published' => true],
             ['label' => 'Status', 'nilai' => 'Negeri', 'urutan' => 2, 'is_published' => true],
-            ['label' => 'NPSN', 'nilai' => '[VERIFIKASI]', 'urutan' => 3, 'is_published' => false],
-            ['label' => 'Akreditasi', 'nilai' => '[VERIFIKASI]', 'urutan' => 4, 'is_published' => false],
-            ['label' => 'Kurikulum', 'nilai' => '[VERIFIKASI]', 'urutan' => 5, 'is_published' => false],
-            ['label' => 'Tahun Berdiri', 'nilai' => '[VERIFIKASI]', 'urutan' => 6, 'is_published' => false],
-            ['label' => 'Alamat', 'nilai' => '[VERIFIKASI]', 'urutan' => 7, 'is_published' => false],
-            ['label' => 'Telepon', 'nilai' => '[VERIFIKASI]', 'urutan' => 8, 'is_published' => false],
-            ['label' => 'Email', 'nilai' => '[VERIFIKASI]', 'urutan' => 9, 'is_published' => false],
-            ['label' => 'Kepala Sekolah', 'nilai' => '[VERIFIKASI]', 'urutan' => 10, 'is_published' => false],
+            ['label' => 'NPSN', 'nilai' => 'Belum diisi', 'urutan' => 3, 'is_published' => false],
+            ['label' => 'Akreditasi', 'nilai' => 'Belum diisi', 'urutan' => 4, 'is_published' => false],
+            ['label' => 'Kurikulum', 'nilai' => 'Belum diisi', 'urutan' => 5, 'is_published' => false],
+            ['label' => 'Tahun Berdiri', 'nilai' => 'Belum diisi', 'urutan' => 6, 'is_published' => false],
+            ['label' => 'Alamat', 'nilai' => 'Belum diisi', 'urutan' => 7, 'is_published' => false],
+            ['label' => 'Telepon', 'nilai' => 'Belum diisi', 'urutan' => 8, 'is_published' => false],
+            ['label' => 'Email', 'nilai' => 'Belum diisi', 'urutan' => 9, 'is_published' => false],
+            ['label' => 'Kepala Sekolah', 'nilai' => 'Belum diisi', 'urutan' => 10, 'is_published' => false],
         ];
 
         foreach ($baris as $item) {

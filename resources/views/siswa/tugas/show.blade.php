@@ -3,7 +3,7 @@
 @section('title', $tugas->judul)
 
 @section('content')
-    <x-page-header :title="$tugas->judul" :subtitle="$tugas->penugasanMengajar?->mataPelajaran?->nama.' &middot; '.$tugas->penugasanMengajar?->pegawai?->nama_lengkap">
+    <x-page-header :title="$tugas->judul" :subtitle="$tugas->penugasanMengajar?->mataPelajaran?->nama.' · '.$tugas->penugasanMengajar?->pegawai?->nama_lengkap">
         <a href="{{ route('siswa.tugas.index') }}" class="btn btn-outline-secondary">Kembali</a>
     </x-page-header>
 

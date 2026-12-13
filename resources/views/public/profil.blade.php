@@ -31,7 +31,7 @@
 
             <div class="row g-4 mb-5">
                 <div class="col-lg-6">
-                    <x-card title="Sejarah Singkat &amp; Visi" class="h-100">
+                    <x-card title="Sejarah Singkat & Visi" class="h-100">
                         <h3 class="h6 fw-bold text-brand">Sejarah Singkat</h3>
                         <p class="text-muted">{{ $pengaturan['sejarah'] ?? '-' }}</p>
 

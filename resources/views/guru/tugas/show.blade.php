@@ -3,14 +3,14 @@
 @section('title', 'Pengumpulan Tugas: '.$tugas->judul)
 
 @section('content')
-    <x-page-header :title="$tugas->judul" :subtitle="$penugasan->mataPelajaran->nama.' &middot; '.$penugasan->kelas->nama.' &middot; Batas: '.\App\Support\Helpers::tanggalIndonesia($tugas->batas_waktu, true)">
+    <x-page-header :title="$tugas->judul" :subtitle="$penugasan->mataPelajaran->nama.' · '.$penugasan->kelas->nama.' · Batas: '.\App\Support\Helpers::tanggalIndonesia($tugas->batas_waktu, true)">
         <a href="{{ route('guru.tugas.edit', [$penugasan, $tugas]) }}" class="btn btn-outline-primary">Edit Tugas</a>
         <a href="{{ route('guru.tugas.index', $penugasan) }}" class="btn btn-outline-secondary">Kembali</a>
     </x-page-header>
 
     @include('guru.partials.nav-penugasan', ['penugasan' => $penugasan])
 
-    <x-card class="mb-4" title="Instruksi &amp; Lampiran">
+    <x-card class="mb-4" title="Instruksi & Lampiran">
         <p class="mb-2">{{ $tugas->instruksi }}</p>
         @if($tugas->lampiran_path)
             <a href="{{ route('berkas.tugas', $tugas) }}" class="btn btn-sm btn-outline-primary">

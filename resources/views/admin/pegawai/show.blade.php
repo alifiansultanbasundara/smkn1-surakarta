@@ -3,7 +3,7 @@
 @section('title', 'Detail Pegawai')
 
 @section('content')
-    <x-page-header :title="$pegawai->nama_lengkap" :subtitle="'NIP: '.$pegawai->nip.' &middot; '.$pegawai->jabatan">
+    <x-page-header :title="$pegawai->nama_lengkap" :subtitle="'NIP: '.$pegawai->nip.' · '.$pegawai->jabatan">
         @if($pegawai->user)
             <form method="POST" action="{{ route('admin.pegawai.reset-password', $pegawai) }}" class="d-inline" data-confirm="Setel ulang password login guru ini?">
                 @csrf
@@ -47,7 +47,7 @@
         </div>
 
         <div class="col-lg-7">
-            <x-card title="Penugasan Mengajar (Mata Pelajaran &amp; Kelas Diampu)">
+            <x-card title="Penugasan Mengajar (Mata Pelajaran & Kelas Diampu)">
                 @if($pegawai->penugasanMengajar->isEmpty())
                     <p class="small text-muted mb-0">Belum ada penugasan mengajar.</p>
                 @else

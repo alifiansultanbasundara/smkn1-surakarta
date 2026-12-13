@@ -15,7 +15,7 @@
         <div class="row g-4">
             <div class="col-lg-5">
                 <div class="d-flex align-items-center gap-2 mb-3">
-                    <img src="{{ asset('images/logo.svg') }}" alt="Logo SMK N 1 Surakarta" width="42" height="42">
+                    <img src="{{ asset('images/logo-smkn1.png') }}" alt="Logo SMK N 1 Surakarta" height="44" style="width: auto; height: 44px; object-fit: contain;">
                     <div>
                         <div class="fw-bold fs-5">SMK N 1 Surakarta</div>
                         <div class="small text-white-50">Sekolah Menengah Kejuruan Negeri</div>

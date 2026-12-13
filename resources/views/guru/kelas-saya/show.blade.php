@@ -4,8 +4,8 @@
 
 @section('content')
     <x-page-header
-        :title="$penugasan->mataPelajaran->nama.' &mdash; '.$penugasan->kelas->nama"
-        :subtitle="$penugasan->kelas->jurusan?->nama.' &middot; '.$penugasan->kelas->tahunAjaran?->labelLengkap()"
+        :title="$penugasan->mataPelajaran->nama.' — '.$penugasan->kelas->nama"
+        :subtitle="$penugasan->kelas->jurusan?->nama.' · '.$penugasan->kelas->tahunAjaran?->labelLengkap()"
     >
         <a href="{{ route('guru.kelas-saya.index') }}" class="btn btn-outline-secondary">Semua Kelas Saya</a>
     </x-page-header>

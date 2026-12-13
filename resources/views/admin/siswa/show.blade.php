@@ -3,7 +3,7 @@
 @section('title', 'Detail Siswa')
 
 @section('content')
-    <x-page-header :title="$siswa->nama_lengkap" :subtitle="'NIS: '.$siswa->nis.' &middot; Tahun Masuk '.$siswa->tahun_masuk">
+    <x-page-header :title="$siswa->nama_lengkap" :subtitle="'NIS: '.$siswa->nis.' · Tahun Masuk '.$siswa->tahun_masuk">
         <form method="POST" action="{{ route('admin.siswa.reset-password', $siswa) }}" class="d-inline" data-confirm="Setel ulang password login siswa ini?">
             @csrf
             <button type="submit" class="btn btn-outline-warning">
@@ -59,7 +59,7 @@
                 </form>
             </x-card>
 
-            <x-card title="Riwayat Kelas &amp; Jurusan">
+            <x-card title="Riwayat Kelas & Jurusan">
                 @if($siswa->riwayatKelas->isEmpty())
                     <p class="small text-muted mb-0">Belum ada riwayat kelas.</p>
                 @else

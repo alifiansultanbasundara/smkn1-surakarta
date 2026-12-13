@@ -3,7 +3,7 @@
 @section('title', 'Jadwal Penugasan Mengajar')
 
 @section('content')
-    <x-page-header :title="$penugasan->mataPelajaran->nama.' &mdash; '.$penugasan->kelas->nama" :subtitle="'Guru Pengampu: '.$penugasan->pegawai->nama_lengkap">
+    <x-page-header :title="$penugasan->mataPelajaran->nama.' — '.$penugasan->kelas->nama" :subtitle="'Guru Pengampu: '.$penugasan->pegawai->nama_lengkap">
         <a href="{{ route('admin.penugasan-mengajar.edit', $penugasan) }}" class="btn btn-outline-primary">Edit Penugasan</a>
         <a href="{{ route('admin.penugasan-mengajar.index') }}" class="btn btn-outline-secondary">Kembali</a>
     </x-page-header>
